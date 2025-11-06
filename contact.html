@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - UrbanMaid</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1 class="logo"><a href="index.html">UrbanMaid</a></h1>
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="fees.html">Salary & Fees</a></li>
+                    <li><a href="presence.html">Our Presence</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+            <button class="register-btn" onclick="window.location.href='register.html'">Register Now</button>
+            <div class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></div>
+        </div>
+        <nav class="mobile-nav" id="mobileNav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="fees.html">Salary & Fees</a></li>
+                <li><a href="presence.html">Our Presence</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="page-content" style="min-height: 60vh; padding: 80px 0; background-color: var(--color-background);">
+        <div class="container">
+            <h2 class="section-title slide-up">📞 Get in Touch with UrbanMaid</h2>
+            <p class="section-subtitle slide-up">We're here to answer your questions and help you find the perfect maid.</p>
+            
+            <div style="display: flex; flex-wrap: wrap; gap: 30px; margin-top: 50px; justify-content: center;">
+                
+                <div class="contact-info reveal" style="flex: 1; min-width: 300px; padding: 30px; background: var(--color-white); border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.08);">
+                    <h3 style="color: var(--color-primary); margin-bottom: 20px;"><i class="fas fa-map-marker-alt"></i> Office Address</h3>
+                    <p>1015, 10th Floor, Skye Corporate Park</p>
+                    <p>Opposite Shalimar Township</p>
+                    <p>78 Vijay Nagar, Indore, MP, India 452010</p>
+                    
+                    <h3 style="color: var(--color-primary); margin-top: 30px; margin-bottom: 20px;"><i class="fas fa-phone-alt"></i> Quick Contact</h3>
+                    <p><strong>Mobile:</strong> <a href="tel:+917727XXXXXX" style="color: var(--color-secondary);">+91-7727XXXXXX</a></p>
+                    <p><strong>Email:</strong> <a href="mailto:Info@urbanmaid.com" style="color: var(--color-secondary);">Info@urbanmaid.com</a></p>
+                </div>
+                
+                <form class="requirement-form reveal delay-1" style="flex: 2; min-width: 400px;">
+                    <h3 style="color: var(--color-secondary); text-align: center; margin-bottom: 25px;">Send Us a Message</h3>
+                    <div class="form-group">
+                        <label for="c_name">Full Name</label>
+                        <input type="text" id="c_name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="c_email">Email Address</label>
+                        <input type="email" id="c_email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="c_mobile">Mobile Number</label>
+                        <input type="tel" id="c_mobile" name="mobile" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="c_message">Your Query</label>
+                        <textarea id="c_message" name="message" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full-width">Submit Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col logo-col">
+                <h3 class="logo">UrbanMaid</h3>
+                <p>1015, 10th Floor, Corporate Park, Indore, India</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-google"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Our Services</h4>
+                <ul>
+                    <li><a href="services.html">All Work House Maid</a></li>
+                    <li><a href="services.html">Cleaner</a></li>
+                    <li><a href="services.html">Cook</a></li>
+                    <li><a href="services.html">Baby Sitter</a></li>
+                    <li><a href="services.html">Driver</a></li>
+                    <li><a href="services.html">Watchman</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Useful Links</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="fees.html">Salary & Fees</a></li>
+                    <li><a href="terms.html">Terms and Conditions</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="faqs.html">FAQs</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <p><i class="fas fa-phone-alt"></i> +91-7727XXXXXX</p>
+                <p><i class="fas fa-envelope"></i> Info@urbanmaid.com</p>
+                <p>Office No. 8, Jagdamba Towers, Vaishali Nagar.</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Copyright &copy; 2024 UrbanMaid. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
